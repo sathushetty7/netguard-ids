@@ -135,12 +135,6 @@ npm install
 npm run dev
 ```
 
-### Local URLs
-
-- Frontend: http://localhost:5173
-- Backend: http://localhost:8000
-- API Documentation: http://localhost:8000/docs
-
 ## 👥 Development Team
 
 **Group 10 — Computer Networks AAT**
